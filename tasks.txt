@@ -1,0 +1,4 @@
+Task 1: Pick up a cup
+Task 2: Grasp a box
+Task 3: Move an object
+Task 4: Put down an object
