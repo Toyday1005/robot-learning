@@ -1,3 +1,4 @@
 Robot Name: W1
 Robot Type: Dual-arm Robot
 Gripper Type: Parallel Gripper
+Arm Count: 2
