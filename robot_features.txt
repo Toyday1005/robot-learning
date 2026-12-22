@@ -1,0 +1,3 @@
+Robot Feature 1: Object Grasping
+Robot Feature 2: Object Placement
+Robot Feature 3: Object Sorting
